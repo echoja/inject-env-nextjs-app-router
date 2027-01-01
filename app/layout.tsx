@@ -25,6 +25,7 @@ export default function RootLayout({
   return (
     <html lang="en">
       <head>
+        {/* eslint-disable-next-line @next/next/no-sync-scripts -- env.js must populate window before the first API request. */}
         <script src="/env.js" />
         <script
           dangerouslySetInnerHTML={{
